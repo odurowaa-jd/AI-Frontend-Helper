@@ -1,16 +1,32 @@
-# React + Vite
+# AI Frontend Helper (React UI Prototype)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Built during my 14th week at **Betechified Africa**, this project focuses on building a modern, interactive user interface for an AI assistant using **React.js**. 
 
-Currently, two official plugins are available:
+##  The React Milestone
+This project serves as my introduction to the React ecosystem, focusing on creating a clean, component-based structure that is ready for future API integration.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Component-Based Architecture:** Designed reusable UI components (Chat windows, Input bars, Sidebar) to keep the code DRY (Don't Repeat Yourself).
+- **State Management:** Used React `useState` hooks to manage the interface states, such as input fields and navigation.
+- **UI/UX Focus:** Prioritized a "chat-style" user experience that mimics modern AI platforms like ChatGPT.
 
-## React Compiler
+## ✨ Key Features
+- **AI-Ready Interface:** A fully responsive frontend layout designed specifically for AI-driven interactions.
+- **Interactive Elements:** Includes functional UI buttons and navigation built with React logic.
+- **Modern Deployment:** Hosted on **Netlify** to demonstrate continuous integration (CI/CD) workflows.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  My Journey & Roadmap
+- **Timeline:** 14 weeks into my frontend journey.
+- **Current Status:** This is currently a **Frontend-only Prototype**.
+- **Future Goal:** The next phase of this project is to integrate a backend API (like OpenAI or Gemini) to bring the chat functionality to life.
 
-## Expanding the ESLint configuration
+##  Technologies Used
+- **React.js** (Functional Components & Hooks)
+- **CSS3** (Custom styling for the chat interface)
+- **Netlify** (Deployment)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔗 Links
+- **Live Demo:** [AI Frontend Helper on Netlify](https://vocal-malabi-200225.netlify.app/)
+- **Source Code:** [GitHub Repository](https://github.com/odurowaa-jd/AI-Frontend-Helper.git)
+
+---
+*Created by [Jessica Danquah]*
